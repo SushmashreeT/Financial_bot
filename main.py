@@ -9,7 +9,7 @@ import time
 
 
 st.set_page_config(
-    page_title="MediChat Pro - Medical Document Assistant",
+    page_title="Financial Reporting Chat Bot Pro - Medical Document Assistant",
     page_icon="🏥",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -83,7 +83,7 @@ if "chat_model" not in st.session_state:
     
 st.markdown("""
 <div style="text-align: center; padding: 2rem 0;">
-    <h1 style="color: #ff4b4b; font-size: 3rem; margin-bottom: 0.5rem;">🏥 MediChat Pro</h1>
+    <h1 style="color: #ff4b4b; font-size: 3rem; margin-bottom: 0.5rem;">🏥 Financial Reporting Chat Bot Pro</h1>
     <p style="font-size: 1.2rem; color: #666; margin-bottom: 2rem;">Your Intelligent Medical Document Assistant</p>
 </div>
 """, unsafe_allow_html=True)
@@ -164,7 +164,7 @@ if prompt := st.chat_input("Ask about your medical documents..."):
                 context = "\n\n".join([doc.page_content for doc in relevant_docs])
                 
                 # Create prompt with context
-                system_prompt = f"""You are MediChat Pro, an intelligent medical document assistant. 
+                system_prompt = f"""You are Financial Reporting Chat Bot Pro, an intelligent medical document assistant. 
                 Based on the following medical documents, provide accurate and helpful answers. 
                 If the information is not in the documents, clearly state that.
 
